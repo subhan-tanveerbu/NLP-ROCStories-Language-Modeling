@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+*.log
+NLP_ROCStories_models/
+
+# Backups and archives
+*_backup.py
+*.zip
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/

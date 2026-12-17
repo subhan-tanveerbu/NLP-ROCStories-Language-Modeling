@@ -1,0 +1,10 @@
+{
+    "model": "DistilBERT fine-tuned",
+    "test_examples": 9456,
+    "candidate_vocabulary_size": 14337,
+    "correct_top1": 4393,
+    "correct_top5": 6771,
+    "top1_accuracy": 0.46457275803722503,
+    "top5_accuracy": 0.7160532994923858,
+    "evaluation_seconds": 8.807350158691406
+}

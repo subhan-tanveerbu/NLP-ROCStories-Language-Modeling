@@ -1,0 +1,10 @@
+{
+  "model": "DistilBERT zero-shot",
+  "test_examples": 9456,
+  "candidate_vocabulary_size": 14337,
+  "top1_accuracy": 0.3597715736040609,
+  "top5_accuracy": 0.626057529610829,
+  "correct_top1": 3402,
+  "correct_top5": 5920,
+  "evaluation_seconds": 31.716800451278687
+}

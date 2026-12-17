@@ -1,0 +1,97 @@
+{
+  "documents_total": 98161,
+  "train_documents": 78528,
+  "validation_documents": 9816,
+  "test_documents": 9817,
+  "train_sentences": 391354,
+  "train_tokens_before_markers": 3876120,
+  "vocabulary_size": 24068,
+  "unk_threshold": 2,
+  "top_20_train_words": [
+    [
+      ".",
+      378967
+    ],
+    [
+      "the",
+      170531
+    ],
+    [
+      "to",
+      135803
+    ],
+    [
+      "a",
+      111465
+    ],
+    [
+      "was",
+      94091
+    ],
+    [
+      "he",
+      90225
+    ],
+    [
+      "she",
+      76387
+    ],
+    [
+      "and",
+      73884
+    ],
+    [
+      "her",
+      58027
+    ],
+    [
+      ",",
+      55438
+    ],
+    [
+      "his",
+      51646
+    ],
+    [
+      "it",
+      47838
+    ],
+    [
+      "i",
+      40893
+    ],
+    [
+      "in",
+      40828
+    ],
+    [
+      "of",
+      37663
+    ],
+    [
+      "for",
+      34555
+    ],
+    [
+      "had",
+      34336
+    ],
+    [
+      "on",
+      28913
+    ],
+    [
+      "they",
+      25605
+    ],
+    [
+      "at",
+      20948
+    ]
+  ],
+  "hapax_words": 9739,
+  "average_train_document_tokens": 49.35971882640587,
+  "license": "CC-BY-4.0 (verify dataset card before redistribution)",
+  "split_seed": 42,
+  "split_ratio": "80/10/10"
+}

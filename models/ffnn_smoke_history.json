@@ -1,0 +1,14 @@
+{
+  "history": {
+    "train_loss": [
+      5.8267597564857985
+    ],
+    "validation_loss": [
+      5.266424476833934
+    ]
+  },
+  "training_seconds": 362.25,
+  "parameters": 4678020,
+  "best_validation_loss": 5.266424476833934,
+  "device": "cpu"
+}

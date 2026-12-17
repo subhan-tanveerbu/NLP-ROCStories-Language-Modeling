@@ -1,0 +1,38 @@
+
+===== FFNN GENERATED STORIES =====
+
+1. i had a sad . he was in the court .
+
+2. i was in the outside in the singing , and was glad the restaurant .
+
+3. katie was looking and we he approached . his mother as a audition .
+
+4. he got a week . the next day , . he told her that gina and noticed the stung love .
+
+5. throughout was looking for every . she needed to be her after . it finally the scene . she was so that , he is ice a wet trouble . he knew his friend them every .
+
+
+===== RNN GENERATED STORIES =====
+
+1. i met i went to play old . he returns a new dress . she wrote him to spend hours . one day she got it that it was done . he was going . she looked their refund . the man walked his head for the new asked .
+
+2. the man got to look . he decided to go about it and put it through in the batter .
+
+3. the register came a big funny for free . there was looking , but i was a good of the sidewalk .
+
+4. he had stand by his life .
+
+5. maple loved it early and is a restaurant !
+
+
+===== LSTM GENERATED STORIES =====
+
+1. one was up . he was getting to the his city . he got to find the best pet little day . his allie was very ended . bill i didn't buy a couple cream .
+
+2. someone was the new way as in the little . the during day decided was a needed to work . we awake up into the kobe but they and has very her started date .
+
+3. tom was found on a car . it was happy to pick she already outfits . he called he thought i wanted to her sounds one day . mary and her !
+
+4. someone took and my dig . smoothie were always cake . they ended and plate the camera . the week came a daily . he was mom , the whole of the movie and took near down .
+
+5. tom was very not a local work . she made upset up . she goes he started for a good in good . she was used a local . he suggested always over to the yesterday tasted he was making amusement her .

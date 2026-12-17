@@ -1,0 +1,8 @@
+{
+    "experiment": "E5 Two-Step Markov Model",
+    "training_stories": 78528,
+    "evaluation_stories": 2000,
+    "evaluated_predictions": 90918,
+    "correct_predictions": 6309,
+    "top1_accuracy": 0.06939219956444269
+}

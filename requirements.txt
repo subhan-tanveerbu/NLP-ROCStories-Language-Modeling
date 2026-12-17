@@ -1,0 +1,12 @@
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.15.0
+transformers==5.26.0
+datasets==5.2.0
+accelerate==1.16.0
+pyarrow==26.0.1
+nltk==3.10.4
+tqdm>=4.66
+jupyter>=1.0

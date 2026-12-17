@@ -1,0 +1,14 @@
+[
+    {
+        "epoch": 1,
+        "train_mlm_loss": 1.77051353335397,
+        "validation_mlm_loss": 1.5855078529934854,
+        "elapsed_seconds": 377.2685248851776
+    },
+    {
+        "epoch": 2,
+        "train_mlm_loss": 1.6269298916145782,
+        "validation_mlm_loss": 1.534962977761857,
+        "elapsed_seconds": 752.6859042644501
+    }
+]
